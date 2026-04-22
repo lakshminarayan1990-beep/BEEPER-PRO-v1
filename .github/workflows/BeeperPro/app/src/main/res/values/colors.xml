@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg">#111111</color>
+    <color name="card">#1C1C1C</color>
+    <color name="surface">#252525</color>
+    <color name="divider">#333333</color>
+    <color name="green">#00FF7F</color>
+    <color name="green_dim">#00CC66</color>
+    <color name="red">#FF4444</color>
+    <color name="white">#FFFFFF</color>
+    <color name="label">#AAAAAA</color>
+    <color name="muted">#888888</color>
+</resources>
